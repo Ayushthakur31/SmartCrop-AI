@@ -1,0 +1,71 @@
+{
+    "best_model": "Gradient Boosting",
+    "use_production_feature": false,
+    "numerical_features": [
+        "Crop_Year",
+        "Area",
+        "Annual_Rainfall",
+        "Fertilizer",
+        "Pesticide"
+    ],
+    "categorical_features": [
+        "Crop",
+        "Season",
+        "State",
+        "Predicted_Crop"
+    ],
+    "model_metrics": {
+        "Linear Regression": {
+            "r2": 0.796853942509993,
+            "mae": 206.0247493268619,
+            "rmse": 797.7610034008387
+        },
+        "Ridge Regression": {
+            "r2": 0.7969752944059022,
+            "mae": 205.76490171502385,
+            "rmse": 797.5226914360242
+        },
+        "Random Forest": {
+            "r2": 0.9365230772854354,
+            "mae": 45.07646864292127,
+            "rmse": 445.9401095324737
+        },
+        "Gradient Boosting": {
+            "r2": 0.9669315879974345,
+            "mae": 39.70286192653998,
+            "rmse": 321.8661267672389
+        },
+        "Extra Trees": {
+            "r2": 0.95976109328407,
+            "mae": 33.96008441059943,
+            "rmse": 355.0517766638871
+        },
+        "Gradient Boosting (Tuned)": {
+            "r2": 0.9522506230913947,
+            "mae": 38.64401778606662,
+            "rmse": 386.76971310371243
+        }
+    },
+    "test_performance": {
+        "r2": 0.9522506230913947,
+        "mae": 38.64401778606662,
+        "rmse": 386.76971310371243
+    },
+    "feature_importances": {
+        "Crop_Coconut": 0.4337105247558136,
+        "Predicted_Crop_Coconut": 0.42140511887797966,
+        "Annual_Rainfall": 0.03821946050990312,
+        "State_Karnataka": 0.02377722578926019,
+        "Area": 0.019799806235818413,
+        "State_Assam": 0.0172614316550679,
+        "State_Chhattisgarh": 0.013801742071813866,
+        "Fertilizer": 0.010673167336300606,
+        "Pesticide": 0.007527943226424801,
+        "Crop_Year": 0.005605334909764273,
+        "State_West Bengal": 0.00366723882283037,
+        "State_Telangana": 0.001858859069267811,
+        "State_Goa": 0.0015385180379717288,
+        "State_Tamil Nadu": 0.0006130819808918244,
+        "State_Puducherry": 0.0002604218356971674
+    }
+}

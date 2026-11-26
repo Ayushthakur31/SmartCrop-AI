@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+
+# Jupyter / IPython
+.ipynb_checkpoints
+
+# ML Artifacts (optional to ignore or track)
+# artifacts/*.pkl
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Environment Variables
+.env
+
+# Node.js
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Testing cache
+.pytest_cache/
+
+# Build files
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
